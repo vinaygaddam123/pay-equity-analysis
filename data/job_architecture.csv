@@ -1,0 +1,26 @@
+job_family,level,level_name,job_title,level_definition
+Quantum Hardware,1,Junior,Junior Quantum Hardware Engineer,Works on defined tasks with guidance; learning the role
+Quantum Hardware,2,Intermediate,Intermediate Quantum Hardware Engineer,Works independently on own tasks; solves usual problems alone
+Quantum Hardware,3,Senior,Senior Quantum Hardware Engineer,Owns complex work end to end; mentors others
+Quantum Hardware,4,Lead,Lead Quantum Hardware Engineer,Leads a team or a technical area; sets priorities for others
+Quantum Hardware,5,Principal,Principal Quantum Hardware Engineer,Sets direction across teams; recognised expert in the company
+Software Engineering,1,Junior,Junior Software Engineer,Works on defined tasks with guidance; learning the role
+Software Engineering,2,Intermediate,Intermediate Software Engineer,Works independently on own tasks; solves usual problems alone
+Software Engineering,3,Senior,Senior Software Engineer,Owns complex work end to end; mentors others
+Software Engineering,4,Lead,Lead Software Engineer,Leads a team or a technical area; sets priorities for others
+Software Engineering,5,Principal,Principal Software Engineer,Sets direction across teams; recognised expert in the company
+Theory & Research,1,Junior,Junior Research Scientist,Works on defined tasks with guidance; learning the role
+Theory & Research,2,Intermediate,Intermediate Research Scientist,Works independently on own tasks; solves usual problems alone
+Theory & Research,3,Senior,Senior Research Scientist,Owns complex work end to end; mentors others
+Theory & Research,4,Lead,Lead Research Scientist,Leads a team or a technical area; sets priorities for others
+Theory & Research,5,Principal,Principal Research Scientist,Sets direction across teams; recognised expert in the company
+Operations,1,Junior,Junior Operations Specialist,Works on defined tasks with guidance; learning the role
+Operations,2,Intermediate,Intermediate Operations Specialist,Works independently on own tasks; solves usual problems alone
+Operations,3,Senior,Senior Operations Specialist,Owns complex work end to end; mentors others
+Operations,4,Lead,Lead Operations Specialist,Leads a team or a technical area; sets priorities for others
+Operations,5,Principal,Principal Operations Specialist,Sets direction across teams; recognised expert in the company
+People & Finance,1,Junior,Junior People & Finance Specialist,Works on defined tasks with guidance; learning the role
+People & Finance,2,Intermediate,Intermediate People & Finance Specialist,Works independently on own tasks; solves usual problems alone
+People & Finance,3,Senior,Senior People & Finance Specialist,Owns complex work end to end; mentors others
+People & Finance,4,Lead,Lead People & Finance Specialist,Leads a team or a technical area; sets priorities for others
+People & Finance,5,Principal,Principal People & Finance Specialist,Sets direction across teams; recognised expert in the company

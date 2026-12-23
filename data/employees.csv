@@ -1,0 +1,262 @@
+employee_id,job_family,level,level_name,gender,tenure_years,performance,location,base_salary_eur
+E0001,Operations,2,Intermediate,M,4.9,1,Paris,44400.0
+E0002,Operations,1,Junior,M,2.6,4,Boston,40900.0
+E0003,Operations,2,Intermediate,F,3.9,1,Paris,48100.0
+E0004,Operations,2,Intermediate,M,6.3,3,Paris,49700.0
+E0005,Software Engineering,1,Junior,F,4.8,3,Paris,46400.0
+E0006,Software Engineering,2,Intermediate,F,0.9,2,Paris,
+E0007,Theory & Research,2,Intermediate,M,4.9,2,Paris,62000.0
+E0008,Software Engineering,2,Intermediate,M,1.0,2,Boston,57000.0
+E0009,Operations,3,Senior,M,5.5,2,Paris,58000.0
+E0010,Quantum Hardware,3,Senior,M,4.0,3,Paris,77000.0
+E0011,Theory & Research,2,Intermediate,F,0.2,2,Paris,61700.0
+E0012,Operations,1,Junior,F,2.0,2,Paris,38900.0
+E0013,Theory & Research,3,Senior,M,2.8,3,Paris,75300.0
+E0014,Quantum Hardware,3,Senior,M,1.1,2,Paris,74500.0
+E0015,Theory & Research,2,Intermediate,M,2.1,3,Boston,57300.0
+E0016,Quantum Hardware,5,Principal,M,4.9,2,Paris,121400.0
+E0017,Operations,3,Senior,M,1.9,1,Paris,55600.0
+E0018,Quantum Hardware,7,Intermediate,M,1.2,3,Paris,60800.0
+E0019,Theory & Research,2,Intermediate,M,4.1,3,Boston,61200.0
+E0020,Quantum Hardware,2,Intermediate,M,1.0,2,Paris,55000.0
+E0021,Quantum Hardware,4,Lead,M,2.4,2,Paris,88500.0
+E0022,Software Engineering,3,Senior,F,3.4,2,Boston,70100.0
+E0023,Theory & Research,2,Intermediate,F,2.3,2,Paris,58000.0
+E0024,Operations,4,Lead,F,3.9,2,Paris,67300.0
+E0025,Software Engineering,3,Senior,M,5.4,2,Boston,70700.0
+E0026,Quantum Hardware,2,Intermediate,M,5.8,3,Paris,60400.0
+E0027,People & Finance,2,Intermediate,M,1.8,4,Paris,49200.0
+E0028,Software Engineering,5,Principal,M,5.2,3,Paris,109500.0
+E0029,Software Engineering,2,Intermediate,M,4.6,2,Paris,60700.0
+E0030,Quantum Hardware,4,Lead,F,0.9,3,Paris,85300.0
+E0031,Quantum Hardware,3,Senior,M,1.4,2,Paris,75400.0
+E0032,Software Engineering,1,Junior,F,1.6,2,Boston,46700.0
+E0033,Quantum Hardware,2,Intermediate,M,4.1,2,Paris,60200.0
+E0034,Theory & Research,1,Junior,F,6.5,2,Paris,50700.0
+E0035,Software Engineering,3,Senior,M,2.0,4,Paris,71900.0
+E0036,Theory & Research,1,Junior,F,2.9,4,Paris,57400.0
+E0037,People & Finance,3,Senior,M,5.5,1,Paris,61800.0
+E0038,Operations,1,Junior,M,4.2,3,Boston,46100.0
+E0039,Software Engineering,2,Intermediate,M,4.6,3,Paris,55000.0
+E0040,Quantum Hardware,3,Senior,M,0.7,1,Paris,69100.0
+E0041,Quantum Hardware,4,Lead,F,1.0,4,Paris,63200.0
+E0042,Quantum Hardware,1,Junior,F,0.4,2,Paris,44800.0
+E0043,Theory & Research,3,Senior,M,2.2,2,Boston,76400.0
+E0044,Quantum Hardware,1,Junior,F,1.7,2,Boston,48100.0
+E0045,Quantum Hardware,2,Intermediate,M,0.7,3,Paris,61200.0
+E0046,Quantum Hardware,4,Lead,M,6.9,3,Boston,97600.0
+E0047,Theory & Research,3,Senior,F,3.8,2,Boston,81300.0
+E0048,Software Engineering,3,Senior,F,1.0,2,Paris,67800.0
+E0049,Quantum Hardware,2,Intermediate,M,2.3,2,Paris,56400.0
+E0050,People & Finance,4,Lead,M,2.3,2,Paris,76300.0
+E0051,Theory & Research,3,Senior,M,4.4,2,Paris,83000.0
+E0052,Theory & Research,4,Lead,F,4.3,1,Paris,99700.0
+E0053,Quantum Hardware,4,Lead,F,6.7,3,Paris,100400.0
+E0054,Operations,4,Lead,F,4.1,1,Boston,69500.0
+E0055,Theory & Research,3,Senior,M,3.7,3,Paris,81200.0
+E0056,Theory & Research,4,Lead,F,0.8,1,Paris,88200.0
+E0057,Software Engineering,3,Senior,M,2.3,3,Paris,72700.0
+E0058,Software Engineering,2,Intermediate,F,1.0,4,Paris,53100.0
+E0059,Software Engineering,3,Senior,M,6.6,3,Paris,79100.0
+E0060,People & Finance,3,Senior,M,0.8,3,Paris,56000.0
+E0061,Quantum Hardware,3,Lead,M,0.1,2,Paris,64700.0
+E0062,Software Engineering,2,Intermediate,F,6.4,3,Paris,54100.0
+E0063,People & Finance,4,Lead,F,5.9,2,Paris,69600.0
+E0064,People & Finance,1,Junior,F,1.0,3,Paris,38500.0
+E0065,People & Finance,3,Senior,F,0.0,1,Boston,45600.0
+E0066,Quantum Hardware,4,Lead,F,5.6,4,Boston,93700.0
+E0067,Theory & Research,4,Lead,F,1.4,2,Paris,88100.0
+E0068,Theory & Research,4,Lead,F,5.1,2,Paris,90500.0
+E0069,Theory & Research,5,Principal,M,0.4,3,Paris,116700.0
+E0070,Theory & Research,1,Junior,F,1.3,4,Boston,48700.0
+E0071,Operations,3,Senior,M,1.0,4,Paris,58300.0
+E0072,Theory & Research,3,Senior,M,1.0,2,Paris,76900.0
+E0073,Software Engineering,1,Junior,F,1.9,2,Boston,42900.0
+E0074,Theory & Research,2,Intermediate,M,1.5,2,Paris,57900.0
+E0075,Quantum Hardware,2,Intermediate,M,1.6,2,Paris,60900.0
+E0076,Theory & Research,3,Senior,F,5.5,2,Paris,70900.0
+E0077,Theory & Research,2,Intermediate,M,5.2,3,Boston,68300.0
+E0078,Software Engineering,3,Senior,F,5.9,2,Paris,73000.0
+E0079,Quantum Hardware,4,Lead,F,2.0,2,Paris,84100.0
+E0080,Theory & Research,1,Junior,M,6.0,2,Paris,56500.0
+E0081,Theory & Research,1,Junior,M,6.7,4,Paris,57500.0
+E0082,Theory & Research,3,Senior,M,4.5,1,Paris,80600.0
+E0083,Software Engineering,1,Junior,F,5.9,4,Paris,46200.0
+E0084,People & Finance,1,Junior,M,2.7,1,Boston,37800.0
+E0085,Software Engineering,2,Intermediate,F,1.3,4,Paris,58400.0
+E0086,Software Engineering,2,Intermediate,M,3.5,1,Paris,51600.0
+E0087,Operations,3,Senior,M,4.7,3,Paris,61600.0
+E0088,Software Engineering,2,Intermediate,M,3.4,3,Paris,66800.0
+E0089,Software Engineering,4,Lead,M,6.0,2,Paris,123000.0
+E0090,People & Finance,3,Senior,F,2.4,2,Paris,53900.0
+E0091,People & Finance,2,Intermediate,F,4.2,1,Paris,45400.0
+E0092,Theory & Research,5,Principal,M,3.3,3,Paris,119900.0
+E0093,Theory & Research,5,Principal,M,6.1,2,Boston,133100.0
+E0094,Theory & Research,3,Senior,M,6.9,2,Paris,89400.0
+E0095,Theory & Research,2,Intermediate,F,0.3,3,Boston,58100.0
+E0096,Software Engineering,5,Principal,M,5.6,1,Boston,102700.0
+E0097,Operations,4,Lead,M,0.3,2,Paris,71500.0
+E0098,Theory & Research,3,Senior,M,6.1,3,Paris,84800.0
+E0099,Quantum Hardware,1,Junior,M,6.0,1,Paris,51300.0
+E0100,Quantum Hardware,2,Intermediate,M,4.7,2,Paris,52900.0
+E0101,Software Engineering,4,Lead,F,4.1,2,Paris,82700.0
+E0102,Quantum Hardware,1,Junior,M,5.0,3,Boston,58200.0
+E0103,Software Engineering,2,Intermediate,F,4.0,4,Paris,54100.0
+E0104,Software Engineering,4,Lead,M,0.9,2,Paris,78800.0
+E0105,Quantum Hardware,1,Junior,M,4.4,2,Boston,49600.0
+E0106,Operations,2,Intermediate,F,6.3,2,Boston,43200.0
+E0107,People & Finance,2,Intermediate,M,4.1,3,Boston,46200.0
+E0108,Software Engineering,1,Junior,M,2.0,2,Paris,48200.0
+E0109,Operations,2,Intermediate,M,7.0,3,Paris,49800.0
+E0110,Theory & Research,1,Junior,M,6.7,2,Paris,53200.0
+E0111,Quantum Hardware,5,Principal,F,0.3,2,Boston,96500.0
+E0112,Software Engineering,2,Intermediate,F,0.8,2,Paris,57800.0
+E0113,Theory & Research,1,Junior,F,2.8,2,Paris,49600.0
+E0114,Operations,1,Junior,M,3.4,2,Paris,41200.0
+E0115,Operations,4,Lead,F,2.3,2,Boston,62000.0
+E0116,Quantum Hardware,2,Intermediate,M,0.3,2,Paris,60300.0
+E0117,Quantum Hardware,1,Junior,F,6.4,1,Boston,51000.0
+E0118,Quantum Hardware,3,Senior,F,4.0,2,Paris,63900.0
+E0119,Quantum Hardware,4,Lead,M,1.1,3,Paris,85200.0
+E0120,People & Finance,2,Intermediate,M,6.9,2,Paris,46200.0
+E0121,Software Engineering,3,Senior,M,1.5,2,Boston,72800.0
+E0122,Quantum Hardware,2,Intermediate,F,1.2,3,Paris,64000.0
+E0123,Theory & Research,2,Intermediate,M,4.2,2,Paris,64900.0
+E0124,Quantum Hardware,2,Intermediate,M,0.0,1,Paris,63600.0
+E0125,Theory & Research,1,Junior,M,6.2,2,Paris,50200.0
+E0126,Quantum Hardware,3,Senior,F,4.6,3,Paris,73200.0
+E0127,Theory & Research,1,Junior,M,1.8,3,Paris,48700.0
+E0128,Theory & Research,3,Senior,M,5.3,4,Paris,80600.0
+E0129,Software Engineering,1,Junior,M,3.6,2,Boston,46200.0
+E0130,Software Engineering,3,Senior,F,6.7,2,Boston,77100.0
+E0131,Operations,4,Lead,F,3.3,3,Paris,70300.0
+E0132,Software Engineering,3,Senior,M,5.5,2,Paris,68000.0
+E0133,People & Finance,4,Lead,M,0.7,2,Paris,75200.0
+E0134,People & Finance,2,Intermediate,M,6.2,2,Paris,49600.0
+E0135,Theory & Research,3,Senior,M,4.2,4,Paris,78800.0
+E0136,Software Engineering,2,Intermediate,F,1.1,3,Paris,49200.0
+E0137,People & Finance,1,Junior,F,5.3,3,Paris,36900.0
+E0138,Quantum Hardware,2,Intermediate,M,1.8,1,Paris,55100.0
+E0139,People & Finance,3,Senior,M,0.8,2,Paris,54900.0
+E0140,Operations,4,Lead,M,6.9,4,Boston,72400.0
+E0141,Quantum Hardware,2,Intermediate,M,0.7,3,Paris,57200.0
+E0142,Quantum Hardware,2,Intermediate,F,6.0,2,Paris,57100.0
+E0143,Software Engineering,2,Intermediate,M,5.3,3,Paris,66600.0
+E0144,Quantum Hardware,4,Lead,F,1.9,3,Boston,83300.0
+E0145,Software Engineering,2,Intermediate,F,5.0,3,Paris,63200.0
+E0146,Quantum Hardware,1,Junior,F,6.6,3,Paris,48900.0
+E0147,Software Engineering,2,Intermediate,M,3.8,2,Paris,58900.0
+E0148,People & Finance,2,Intermediate,M,1.1,2,Paris,42600.0
+E0149,Quantum Hardware,1,Junior,F,6.4,2,Paris,51100.0
+E0150,Software Engineering,2,Intermediate,F,6.9,3,Paris,46400.0
+E0151,Software Engineering,1,Junior,M,2.4,1,Paris,36100.0
+E0152,Theory & Research,3,Senior,M,1.5,4,Boston,74000.0
+E0153,Theory & Research,1,Junior,M,2.0,1,Boston,53000.0
+E0154,Quantum Hardware,3,Senior,M,6.5,2,Paris,72200.0
+E0155,Software Engineering,3,Senior,M,3.3,4,Paris,67100.0
+E0156,Theory & Research,4,Lead,F,3.1,3,Paris,90500.0
+E0157,Theory & Research,2,Intermediate,M,2.6,3,Boston,63700.0
+E0158,Theory & Research,2,Intermediate,M,2.9,3,Paris,61500.0
+E0159,Software Engineering,2,Intermediate,F,0.6,3,Paris,54100.0
+E0160,Quantum Hardware,2,Intermediate,F,5.4,3,Paris,57200.0
+E0161,Theory & Research,1,Junior,F,1.0,2,Boston,49600.0
+E0162,Quantum Hardware,2,Intermediate,M,6.7,3,Boston,64600.0
+E0163,Theory & Research,2,Intermediate,M,2.8,3,Paris,66100.0
+E0164,Operations,3,Senior,M,6.6,3,Paris,58600.0
+E0165,Software Engineering,2,Intermediate,M,2.3,2,Boston,55800.0
+E0166,Operations,5,Principal,M,5.4,3,Boston,104700.0
+E0167,Software Engineering,1,Junior,M,2.0,2,Paris,48400.0
+E0168,Quantum Hardware,3,Senior,M,1.2,1,Paris,66500.0
+E0169,Operations,4,Lead,F,5.4,2,Paris,69600.0
+E0170,Quantum Hardware,1,Junior,M,4.3,4,Boston,56900.0
+E0171,Quantum Hardware,1,Junior,M,1.9,3,Paris,48800.0
+E0172,Operations,1,Junior,M,3.9,2,Paris,41700.0
+E0173,Theory & Research,5,Principal,M,3.6,1,Paris,116700.0
+E0174,Software Engineering,2,Intermediate,M,0.4,3,Boston,53700.0
+E0175,Operations,4,Lead,M,2.9,2,Paris,77800.0
+E0176,Software Engineering,4,Lead,F,6.2,1,Boston,82700.0
+E0177,Software Engineering,1,Junior,F,0.0,2,Paris,43500.0
+E0178,Theory & Research,4,Lead,F,1.0,3,Paris,85100.0
+E0179,Software Engineering,3,Senior,F,2.8,3,Paris,69500.0
+E0180,Software Engineering,3,Senior,M,2.6,2,Boston,68300.0
+E0181,Operations,1,Junior,F,1.2,2,Paris,39300.0
+E0182,People & Finance,1,Junior,M,3.1,2,Paris,38400.0
+E0183,People & Finance,4,Lead,F,1.5,3,Paris,65900.0
+E0184,Theory & Research,2,Intermediate,M,5.0,1,Paris,62100.0
+E0185,Theory & Research,2,Intermediate,F,2.9,3,Paris,55800.0
+E0186,Software Engineering,2,Intermediate,M,2.2,2,Paris,54800.0
+E0187,Quantum Hardware,1,Junior,F,6.3,3,Boston,52300.0
+E0188,Software Engineering,2,Intermediate,M,0.4,2,Boston,63000.0
+E0189,Quantum Hardware,3,Senior,F,0.7,2,Paris,67100.0
+E0190,Quantum Hardware,4,Lead,M,2.5,1,Paris,100100.0
+E0191,Quantum Hardware,3,Senior,F,6.2,4,Boston,64300.0
+E0192,Quantum Hardware,3,Senior,F,6.0,3,Paris,80700.0
+E0193,Software Engineering,5,Principal,F,2.8,2,Paris,97600.0
+E0194,Operations,1,Junior,M,3.5,2,Paris,34200.0
+E0195,Software Engineering,2,Intermediate,M,0.9,2,Boston,58800.0
+E0196,Operations,3,Senior,M,2.9,2,Paris,58800.0
+E0197,People & Finance,4,Lead,M,2.3,2,Paris,75300.0
+E0198,Theory & Research,2,Intermediate,M,2.4,2,Paris,69300.0
+E0199,Quantum Hardware,3,Senior,M,1.5,2,Paris,72500.0
+E0200,Operations,4,Lead,M,4.7,1,Paris,77700.0
+E0201,Software Engineering,4,Lead,M,0.0,1,Boston,89800.0
+E0202,Quantum Hardware,3,Senior,M,3.5,2,Paris,74700.0
+E0203,Operations,2,Intermediate,M,2.6,2,Paris,48300.0
+E0204,Operations,2,Intermediate,M,6.8,4,Paris,49900.0
+E0205,Quantum Hardware,3,Senior,M,2.6,2,Paris,76400.0
+E0206,Theory & Research,5,Principal,M,3.0,2,Paris,112400.0
+E0207,Quantum Hardware,3,Senior,M,2.0,2,Paris,81200.0
+E0208,Software Engineering,2,Intermediate,M,1.1,3,Paris,57900.0
+E0209,Theory & Research,1,Junior,M,3.7,2,Paris,51800.0
+E0210,Software Engineering,1,Junior,M,2.8,3,Paris,53900.0
+E0211,Quantum Hardware,3,Senior,M,4.4,2,Paris,77100.0
+E0212,Software Engineering,5,Principal,M,0.3,3,Paris,110000.0
+E0213,People & Finance,1,Junior,M,5.9,2,Paris,41300.0
+E0214,Quantum Hardware,2,Intermediate,M,4.0,2,Boston,60000.0
+E0215,Quantum Hardware,5,Principal,F,1.3,2,Paris,96700.0
+E0216,Operations,3,Senior,M,6.8,3,Paris,56300.0
+E0217,Quantum Hardware,3,Senior,M,3.8,3,Paris,82900.0
+E0218,Software Engineering,2,Intermediate,M,2.5,2,Paris,62100.0
+E0219,Quantum Hardware,3,Senior,M,6.5,3,Paris,75900.0
+E0220,Quantum Hardware,5,Principal,F,3.6,4,Paris,101200.0
+E0221,Quantum Hardware,1,Junior,F,0.4,2,Paris,48200.0
+E0222,Software Engineering,3,Senior,F,5.6,3,Boston,64700.0
+E0223,People & Finance,2,Intermediate,F,1.6,2,Boston,46700.0
+E0224,Operations,2,Intermediate,F,2.2,3,Paris,44000.0
+E0225,Software Engineering,1,Junior,M,1.2,4,Boston,45800.0
+E0226,Software Engineering,2,Intermediate,M,3.1,4,Paris,55900.0
+E0227,Software Engineering,2,Intermediate,F,4.2,2,Paris,56100.0
+E0228,People & Finance,2,Intermediate,M,3.3,1,Paris,47400.0
+E0229,Theory & Research,3,Senior,M,4.5,3,Paris,80400.0
+E0230,Theory & Research,3,Senior,M,2.6,2,Paris,81300.0
+E0231,Software Engineering,3,Senior,M,1.5,3,Paris,71500.0
+E0232,Theory & Research,3,Senior,M,1.9,2,Paris,69500.0
+E0233,Quantum Hardware,1,Junior,F,3.7,3,Paris,50000.0
+E0234,Quantum Hardware,2,Intermediate,M,1.0,2,Paris,57100.0
+E0235,Quantum Hardware,2,Intermediate,M,0.5,2,Paris,60100.0
+E0236,Operations,2,Intermediate,M,1.7,2,Paris,48200.0
+E0237,Software Engineering,2,Intermediate,F,5.3,2,Paris,57800.0
+E0238,Software Engineering,2,Intermediate,M,1.7,3,Paris,55900.0
+E0239,Software Engineering,3,Senior,M,7.0,3,Boston,74500.0
+E0240,Operations,2,Intermediate,F,0.1,2,Boston,46200.0
+E0241,Software Engineering,2,Intermediate,M,5.9,2,Paris,56600.0
+E0242,Operations,5,Principal,M,6.2,2,Boston,91700.0
+E0243,Quantum Hardware,3,Senior,M,2.4,2,Paris,75900.0
+E0244,Quantum Hardware,1,Junior,M,2.8,3,Paris,48700.0
+E0245,Quantum Hardware,1,Junior,M,1.9,4,Paris,51400.0
+E0246,Operations,1,Junior,F,6.8,2,Paris,41200.0
+E0247,Software Engineering,2,Intermediate,M,5.4,2,Boston,54500.0
+E0248,Quantum Hardware,3,Senior,M,0.3,2,Paris,71000.0
+E0249,Operations,1,Junior,M,5.2,2,Paris,42700.0
+E0250,Software Engineering,2,Intermediate,M,4.5,3,Paris,61600.0
+E0251,Software Engineering,2,Intermediate,M,1.7,3,Boston,58200.0
+E0252,Software Engineering,1,Junior,F,3.2,2,Paris,46400.0
+E0253,People & Finance,3,Senior,F,1.9,2,Paris,54300.0
+E0254,Software Engineering,1,Junior,M,2.8,1,Boston,48200.0
+E0255,Theory & Research,3,Senior,F,6.4,3,Paris,67300.0
+E0256,Quantum Hardware,4,Lead,F,4.3,3,Paris,89600.0
+E0257,Operations,4,Lead,M,3.1,3,Boston,72100.0
+E0258,Operations,3,Senior,F,0.8,2,Paris,55000.0
+E0259,Software Engineering,3,Senior,M,5.5,4,Boston,81500.0
+E0260,Theory & Research,2,Intermediate,F,5.6,4,Paris,67800.0
+E0031,Quantum Hardware,3,Senior,M,1.4,2,Paris,75400.0
